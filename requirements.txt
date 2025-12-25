@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+requests
+tenacity
+python-dotenv
+prometheus-client
+pytest
+httpx
+pydantic
+pydantic-settings
